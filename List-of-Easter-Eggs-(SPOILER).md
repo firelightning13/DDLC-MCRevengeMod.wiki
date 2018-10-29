@@ -4,7 +4,10 @@ This page will explain these easter eggs, so you can see the progress and direct
 \* Note: This list only explain the location of the files. I can only explain them briefly and not in full detail. You have to discover them by yourself.
 
 ## In-Game Appearance and Mechanics
-Will be updated soon.
+1. "History" page usually avoids glitched text or irregular or "unimportant" dialogues by MC while in conversation. _There are a few exceptions_
+2. Restarting again in the first scene of the game resulting in normal conversation just like the original DDLC. _There will be a weird "new unheard dialogues" appear, very obvious when skipping the dialogues_
+3. Questionable "profanity filter" operation. There is some conversation that was "missed" to filter it out.
+\* Will be updated soon
 
 ## Outside game, unused files
 1. [Valentine Card from Sayori](https://github.com/firelightning13/DDLC-MCRevengeMod/blob/master/mod_assets/valentines%20day%20from%20sayori.jpg) in `mod_assets` folder. Don't know why I kept it there, but that's quite a nice spot to put important things. _Not useful in any way_
