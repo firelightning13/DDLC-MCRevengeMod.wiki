@@ -1,7 +1,7 @@
 # Easter Eggs List
 This page will explain these easter eggs, so you can see the progress and direction that this mod has to offer. They can be found in-game mechanics, or outside the game, or even in this github. The order might be a bit unorganized but it will be fixed soon (either in-game timeline or alphabetic).
 
-\* Note: This list only explain the location of the files. I can only explain them briefly and not in full detail.
+\* Note: This list only explain the location of the files. I can only explain them briefly and not in full detail. You have to discover them by yourself.
 
 ## In-Game Appearance and Mechanics
 Will be updated soon.
