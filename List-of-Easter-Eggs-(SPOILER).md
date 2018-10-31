@@ -1,12 +1,18 @@
 # Easter Eggs List
+_"A mod that mod developer hates his own modification."_
+
 This page will explain these easter eggs, so you can see the progress and direction that this mod has to offer. They can be found in-game mechanics, or outside the game, or even in this github. The order might be a bit unorganized but it will be fixed soon (either in-game timeline or alphabetic).
 
-\* Note: This list only explain the location of the files. I can only explain them briefly and not in full detail. You have to discover them by yourself.
+\* Note: This list only explain the location of the files. I can only explain some of them briefly and (sometimes) not in full detail. **You have to discover them by yourself.**
 
 ## In-Game Appearance and Mechanics
-1. "History" page usually avoids glitched text or irregular or "unimportant" dialogues by MC while in conversation. _There are a few exceptions_
-2. Restarting again in the first scene of the game resulting in normal conversation just like the original DDLC. _There will be a weird "new unheard dialogues" appear, very obvious when skipping the dialogues_
-3. Questionable "profanity filter" operation. There is some conversation that was "missed" to filter it out.
+1. Delete `mod_firstrun` in `[Your DDLC folder]/game` will reset everything properly, just like first time downloading and playing my mod. _This make irreversible effect listed below "reversible", but have to go through everything again_
+2. "History" page usually avoids glitched text, or irregular or "unimportant" dialogues by MC while in conversation. _There are a few exceptions_
+3. Restarting again in the first scene of the game resulting in normal conversation just like the original DDLC. _There will be weird "new unheard dialogues" appear, very obvious when skipping the dialogues_
+4. Questionable "profanity filter" operation. There are some conversations that were "missed" to filter them out. _Probably in day 2 scene_
+5. Day 1 to day 2 transition, where there are a "chain/number 8" logo and chibi Monika at the middle and colored "tile" at left and right of the screen. The message is quite unclear. _Only happened once, restarting/reloading the game may not appear anymore_
+6. In "hanging out with Natsuki scene", there is a secret route where MC is helping Natsuki getting up by skipping the dialgoues. _There is a skip button enabled without notice (from grey to dark colored "Skip" button) somewhere between that scene. Only happened once_
+
 \* Will be updated soon
 
 ## Outside game, unused files
@@ -15,5 +21,8 @@ This page will explain these easter eggs, so you can see the progress and direct
 3. `dnn.ogg` in `mod_assets/sfx` folder. A person talking about DNN (deep neural network). Don't know why I did that, but just like `pj.ogg`, it does not present in github. _Not useful in any way_
 4. [123123.png](https://github.com/firelightning13/DDLC-MCRevengeMod/blob/master/mod_assets/cg/123213.png) in `mod_assets/cg` folder. B&W Sayori hanging scene with no face(blacked out). _Only used in the early version, but not in latest version_
 5. `fywdiab_nerbh.png` in `mod_assets/bg` folder. Not present in github. The word "project_faith" written at the center of the picture. Putting the picture under black background reveals more words surrounding it. Blending it with white background hides them and only "project_faith" word appears. _Supposed to reveal at the startup game, along with pj.ogg_
+6. `inject.rpyc` inside `game` folder is nothing more than a dummy file. However, tampering it might result in not able to run the game properly. Does not appear in github. _Naming other file same as this one will not work, even though it's dummy_
+7. "Hidden developer message" by me. It's located somewhere in the `game` folder. _Hint: It's not in `.rpa` form_
+8. The files appearing outside the game while playing may appear as a jumble of text name file or proper one. There are total of 4. _The author of the message is unknown_
 
 \* Will be updated soon
