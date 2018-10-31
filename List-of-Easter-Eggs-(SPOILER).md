@@ -1,6 +1,10 @@
 # Easter Eggs List
 _"A mod that mod developer hates his own modification."_
 
+> Sayonika will be established very soon (by the making of this post). I wanted to post this mod in that website to give some exposure to my mod, hoping that someone is interested in taking over this mod.
+> Also, I thought on making wiki, specifically on easter eggs in my mod. So far, I think no one dug my secret lair yet, as there are lots of things that you don't know about my mod and its direction. I'll try to make it clear, but spoiler alert though.
+> I'll probably need some assistant to check grammar, or any easter eggs that you find did not make it on the list. Because I somehow forgot where I hide my secrets, so it will be tough to find them. Use rpatool and unrpyc to make things easier.
+
 This page will explain these easter eggs, so you can see the progress and direction that this mod has to offer. They can be found in-game mechanics, or outside the game, or even in this github. The order might be a bit unorganized but it will be fixed soon (either in-game timeline or alphabetic).
 
 \* Note: This list only explain the location of the files. I can only explain some of them briefly and (sometimes) not in full detail. **You have to discover them by yourself.**
