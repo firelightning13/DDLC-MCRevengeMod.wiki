@@ -3,40 +3,91 @@
 **THIS PAGE IS UNFINISHED. WILL BE UPDATED SOON**
 
 # Guides for Mod Developers
-To get started, you should have learned a basic language called _"Python"_ and _"Renpy"_. The game uses Renpy as the main language, and it uses based on Python language. After you learned them things or two, you should good to go. If you still don't understand, there are some back-end mod developer can help you get started in DDMC Discord server.
+To get started, you should have learned a basic language called _"Python"_ and _"Renpy"_. The game uses Renpy as the main language, and it uses based on Python language. After you learned them things or two, you should good to go. If you still don't understand, there are some back-end mod developers that can help you getting started in DDMC Discord server.
 
 * [How to Mod DDLC (Reddit page)](https://www.reddit.com/r/DDLCMods/comments/9cawwv/so_you_wanna_get_started_modding_ddlc/)
 * For further assistant, you can join the discord link here: https://discord.gg/GsMNsb3 _(DDMC Discord server)_
 * To know more advanced stuff about Renpy, you can go to [Renpy's Documentation website](https://www.renpy.org/doc/html/index.html).
 
-Most people think that they should only learn Renpy rather than Python. It depends on what kind of mod what you want to develop. Most mods do that as they usually focused on stories and art styles. In this particular mod, this mod is mostly focused on functionality and modifying core mechanics.
+Most people think that they should only learn Renpy rather than Python. It depends on what kind of mod what you want to develop. Most modders prefer that as they usually focused on stories and art styles. In this particular, this mod is mostly focused on functionality and modifying core mechanics.
 
 ### Tables of Content
-* 
+* [**General Description of the Mod**](https://github.com/firelightning13/DDLC-MCRevengeMod/wiki/Developer-Info-about-this-mod#general-description-of-this-mod)
+* [**Timeline, Ending Scene and Story Plot**](https://github.com/firelightning13/DDLC-MCRevengeMod/wiki/Developer-Info-about-this-mod#timeline-ending-scene-and-story-plot)
+* [**Main features, and inevitable flaws**](https://github.com/firelightning13/DDLC-MCRevengeMod/wiki/Developer-Info-about-this-mod/#main-features-and-inevitable-flaws)
 
 ## Before attempting to take over my mod
 This mod is **hugely complicated and time-consuming** than any other mods. If I only focus on developing this mod in 2-3 hours a day, then the final release would be a year after the initial phase of the development. I made a huge mess in my code, and cleaning them would take forever I think. **Making this mod from scratch is a good idea.** _But if you don't want that, you are welcome to modify my mod from here._
 
 ## General description of this mod
 * **Story synopsis:** MC is a self-aware, sentient being. He's going through a hard time after remembering that his best friend, Sayori has committed suicide. He attempts to avenge her through his power and fights whoever made her do so. (continuation from Act I)
-* **Genre:** Drama
-* **Core mechanics (so far):** This game uses "save-and-load" and "skip" features. This is just like _Life is Strange_, but can go back and redo every time instantly to make things right.
+* **Genre:** Drama, Glitchy Horror(?)
+* **Core mechanics used (so far):** This game uses "save-and-load" and "skip" features. This is just like _Life is Strange_, but can go back and redo every time instantly to make things right.
 * **Dozens of possibilities** of the story path, since going back in time is possible.
 * **Other cosmetic addition:** Graphics and sounds glitched throughout the gameplay to make the atmosphere interesting.
 
 ## Timeline, Ending Scene and Story Plot
 > A rough timeline graph can be seen here: https://docs.google.com/drawings/d/1s7001xrDcHZzmLaQE0MsihgTjPdeNbdQ7lsAVNuWFdM
 
-**This mod initially has no direction.** It is rather just a **concept introduction** than an actual finished mod. The start of the story is quite slow before introducing to core mechanics (IMO). There are paths that were blocked when reloading to previous save _(consequently, it will be either automatically skipping to the next scene or simply crash the game)_ because I am simply lazy to make another dozen of "useless" routes. This is quite a blind move, where you fill up missing routes and you tend to forget the main direction of this mod and the ending scene that you are trying to achieve once it's done.
+**This mod initially has no direction.** It is rather just a **concept introduction** than an actual finished mod. The start of the story is quite slow before introducing to core mechanics (IMO). There are paths that were blocked when reloading to previous save _(consequently, it will be either automatically skipping to the next scene or simply crash the game)_ because I am simply lazy to make another dozen of "useless" routes. This is quite a blind move, where you fill up missing routes then you tend to forget the main direction of this mod and the ending scene that you are trying to achieve once it's done.
 
-Speaking of ending, **this mod doesn't have a single thought out ending scene**. I was thinking two or three endings that I want to achieve, which can be:
+Speaking of ending, **this mod doesn't have a single thought out ending scene**. I was thinking two or three endings that I want to achieve before, but that day it wasn't my huge priority _(this is the biggest mistake I've ever made)_ and almost to none of my concern. Right now _(as I'm writing this post)_, there are some endings that I could come up with, which is:
 * MC gets his best friend back and lives happily ever after, after game corrupts and start over. _A cliche ending that I could think of_; **or**
 * MC saved his best friend after going back in time (Act I). _Or after successfully recovered her character file_
 * MC takes over the whole game and do whatever he wants _A typical character who has an ego trait_
 * Monika and MC are now together forever as they both trapped in the game and other characters are already dead.
 * All girls, including Monika can be individually saved by MC. _But he will forget his best friend, Sayori_
-Though that some ending scene might contradict the synopsis of the story.
+
+These endings are just a suggestion, though that some ending scenes might contradict the synopsis of the story.
 
 **There is no plot twist that I can possibly think of.** I can already tell that whenever I read this page back, I think my lack of management of this mod is pretty much high.
 
-**How about plot holes?**. There are no plot holes, _except the whole mod itself._ Saving and loading concept is an incredible concept that I have made. Though it is a bad idea because it opens more possible route that players can explore. When the route is unavailable, their dissatisfactions are inevitable.
+**How about plot holes?**. There are no plot holes, _except the whole mod itself._
+
+## Main features, and inevitable flaws
+This game uses **"save-and-load"** and **"skipping dialogues"** concept, where you can relate it to _time travel_. I'm pretty sure no one ever do these or overlooked these feature. Usually, visual novels don't like this method, as it is usually focused on art styles and/or story-wise _(sometimes they can add some kind of minigame inside them)_.
+
+**"Save-and-load" concept** is possible with the variable called `persistent`, where it stores variables and can be accessed at any time _(any saves)_, while normal variables only store at the current state of the game _(only related saves)_. This `persistent` variable usually used for settings purposes, such as _"enable skipping unseen text"_ or it can be used for _"secret ending"_.
+
+* **Normal variable:** `$ i_met_monika = 1`
+* **Persistent variable:** `$ persistent.i_met_monika = 1`
+
+An example script that I can come up with (based on the variable above):
+```python
+# Declare the variable first on any .rpy you want
+default persistent.i_met_monika = 0
+
+label time_travel: # label inside game script on any .rpy you want
+    m 5a "Hi, [player]!"
+    if persistent.i_met_monika == 1:
+        "I think I met Monika before"
+        mc "Did I see you before though?"
+        jump other_scene #jumps to any scene you want (alternative route)
+    mc "Hi, Monika!"
+    $ persistent.i_met_monika = 1
+    m "Want to hang out with me?" # this is just an example
+    jump main_scene #jump to any scene you want (main route)
+```
+Save the game when Monika says "Hi, [player]!" to you, then you continue until it jumps to main scene. After that, you can reload to the previous save, and the MC will recognize Monika from the start, then it jumps to other alternative scene. I'm not sure you are quite suprised with this technique, but I've been doing this for months, thinking about how many route I can make.
+
+**"Skipping dialogues" concept** is very easy to make. When players skipping, instead of going to main route, they will going to the other route instead.
+
+An example script that I can come up with:
+```python
+label speed_up:
+    $ preference.skip_unseen = 1 # enable skipping unseen text
+    n "Where's my cupcakes?"
+    y "I-I don't know."
+    if config.skipping == 1: # detects if player is skipping
+        jump other_scene # main route
+    n "Sayori, have you seen my cupcakes?"
+    s "A-ah. I guess? hehe"
+    jump main_scene
+
+label other_scene: # i made this just in case if you don't know how to reset everything to normal
+    $ preference.skip_unseen = 0 # disable skipping unseen text
+    $ config.skipping = 0 # stop skipping
+    "I skipped everything. Now I don't know if Natsuki has found her cupcakes..."
+    return
+```
+Skip the text where Natsuki ask Yuri about her cupcakes _(you will see the "Skip" button hightlighted at the bottom text box)_. Then it will continue to the alternative scene and stops the skipping automatically. _Note: For some low-end devices, it may lag a little bit, and it may "accidently" skips some dialogue that you already made (hit-or-miss, per se)._ For low-end devices compatibility, use [**this**](https://github.com/firelightning13/DDLC-MCRevengeMod/blob/master/day2b.rpy#L810) method instead. _(where I use `cps`(character appears per second) to "act" like the dialogues were skipping)_
