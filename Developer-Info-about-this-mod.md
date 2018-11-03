@@ -91,3 +91,11 @@ label other_scene: # i made this just in case if you don't know how to reset eve
     return
 ```
 Skip the text where Natsuki ask Yuri about her cupcakes _(you will see the "Skip" button hightlighted at the bottom text box)_. Then it will continue to the alternative scene and stops the skipping automatically. _Note: For some low-end devices, it may lag a little bit, and it may "accidently" skips some dialogue that you already made (hit-or-miss, per se)._ For low-end devices compatibility, use [**this**](https://github.com/firelightning13/DDLC-MCRevengeMod/blob/master/day2b.rpy#L810) method instead. _(where I use `cps`(character appears per second) to "act" like the dialogues were skipping)_
+
+\* Will be updated soon
+
+## Cosmetic changes: How-to glitch stuff
+
+## Other things to consider
+
+## Convenient things: Custom editors, packaging methods and others
