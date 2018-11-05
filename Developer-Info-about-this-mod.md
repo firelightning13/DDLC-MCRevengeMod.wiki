@@ -14,16 +14,16 @@ Most people think that they should only learn Renpy rather than Python. It depen
 ### Tables of Content
 * [**General Description of the Mod**](https://github.com/firelightning13/DDLC-MCRevengeMod/wiki/Developer-Info-about-this-mod#general-description-of-this-mod)
 * [**Timeline, Ending Scene and Story Plot**](https://github.com/firelightning13/DDLC-MCRevengeMod/wiki/Developer-Info-about-this-mod#timeline-ending-scene-and-story-plot)
-* [**Main features, and inevitable flaws**](https://github.com/firelightning13/DDLC-MCRevengeMod/wiki/Developer-Info-about-this-mod/#main-features-and-how-to-handle-them)
-* **Atmosphere: How-to glitch stuff**
-* [**Convenient things: Custom editors, packaging methods and others**](https://github.com/firelightning13/DDLC-MCRevengeMod/wiki/Developer-Info-about-this-mod#convenient-things-custom-editors-packaging-methods-and-others)
+* [**Main Features, and How to Handle Them**](https://github.com/firelightning13/DDLC-MCRevengeMod/wiki/Developer-Info-about-this-mod/#main-features-and-how-to-handle-them)
+* [**The Game Atmosphere, and How-to Glitch Stuff**](https://github.com/firelightning13/DDLC-MCRevengeMod/wiki/Developer-Info-about-this-mod#the-game-atmosphere-and-how-to-glitch-stuff)
+* [**Convenient things: Custom editors, Packaging Methods and Others**](https://github.com/firelightning13/DDLC-MCRevengeMod/wiki/Developer-Info-about-this-mod#convenient-things-custom-editors-packaging-methods-and-others)
 
 ## Before attempting to take over my mod
-This mod is **hugely complicated and time-consuming** than any other mods. If I only focus on developing this mod in 2-3 hours a day, then the final release would be a year after the initial phase of the development. I made a huge mess in my code, and cleaning them would take forever I think. **Making this mod from scratch is a good idea.** _But if you don't want that, you are welcome to modify my mod from here._
+This mod is **hugely complicated and time-consuming** than any other mods. If I only focus on developing this mod in 2-3 hours a day, then the final release would be half a year after the initial phase of the development. I made a huge mess in my code, and cleaning them would take forever I think. **Making this mod from scratch is a good idea.** _But if you don't want that, you are welcome to modify my mod from here._
 
 ## General description of this mod
-* **Story synopsis:** MC is a self-aware, sentient being. He's going through a hard time after remembering that his best friend, Sayori has committed suicide. He attempts to avenge her through his power and fights whoever made her do so. (continuation from Act I)
-* **Genre:** Drama, Glitchy Horror(?)
+* **Story synopsis:** MC is a self-aware, sentient being. He's going through a hard time after remembering that his best friend, Sayori has committed suicide. He attempts to avenge her through his power and fights whoever made her do so. (re-Act II)
+* **Genre:** Drama, Glitch, Horror(?)
 * **Core mechanics used (so far):** This game uses "save-and-load" and "skip" features. This is just like _Life is Strange_, but can go back and redo every time instantly to make things right.
 * **Dozens of possibilities** of the story path, since going back in time is possible.
 * **Other cosmetic addition:** Graphics and sounds glitched throughout the gameplay to make the atmosphere interesting.
@@ -43,7 +43,7 @@ Speaking of ending, **this mod doesn't have a single thought out ending scene**.
 
 These endings are just a suggestion, though that some ending scenes might contradict the synopsis of the story.
 
-## Main features, and how to handle them
+## Main Features, and How to Handle Them
 This game uses **"save-and-load"** and **"skipping dialogues"** concept, where you can relate it to _time travel_. I'm pretty sure no one ever does these or overlooked these feature. Usually, visual novels don't like this method, as it is usually focused on art styles and/or story-wise _(sometimes they can add some kind of minigame inside them)_.
 
 ### Save-and-load
@@ -112,25 +112,39 @@ label other_scene: # i made this just in case if you don't know how to reset eve
     "I skipped everything. Now I don't know if Natsuki has found her cupcakes..."
     return
 ```
+\* Before executing the script above, you have to add `$ preferences.skip_unseen = False` in `splash.rpy`, under `label after_load` to **disable "skip unseen text" when players going to other saves/quit the game** after `preference.skip_unseen` is enabled, which is not intended by them. [_An example can be seen here_](https://github.com/firelightning13/DDLC-MCRevengeMod/blob/master/splash.rpy#L373)
+
 Skip the text where Natsuki ask Yuri about her cupcakes _(you will see the "Skip" button highlighted at the bottom text box)_. Then it will continue to the alternative scene and stops the skipping automatically. _Note: For some low-end devices, it may lag a little bit, and it may "accidentally" skips some dialogue that you already made (hit-or-miss, per se)._ For low-end devices compatibility, use [**this**](https://github.com/firelightning13/DDLC-MCRevengeMod/blob/master/day2b.rpy#L810) method instead (after you finished skipping the dialogues). _(where I use `cps`(character appears per second) to "act" like the dialogues were skipping)_
 
-## Cosmetic changes: How-to glitch stuff
+## The Game Atmosphere, and How-to Glitch Stuff
+This game's atmosphere relies on **disturbing music** and sounds when the game is _"glitched"_. A set of glitched music and sounds are already in [`game/SFX`](https://github.com/firelightning13/DDLC-MCRevengeMod/tree/master/mod_assets/sfx) folder, and you are free to use them as you like. [_Please read notice before using them, at the bottom of this page_](https://github.com/firelightning13/DDLC-MCRevengeMod/wiki/Developer-Info-about-this-mod#notice)
 
+I'm using FL Studio 12 (now 20) as an audio tool (and I suck at composing musics), and I used a plugin called Illformed's dBlue Glitch v1.3 to "glitchify" them. Unfortunately, you have to pay to get FL Studio 12 for $99 _(Fruity Edition)_. I got lucky as my cousin is a part-time musician and he has one installed into his computer, and I use it. There are probably other ways to glitch the sounds that I don't know.
+* [**FL Studio 20**](https://www.image-line.com/flstudio/)
+* [**dBlue Glitch v1.3**](http://illformed.org/) _VST plugin, download the old version instead of new_
 
 ## Other things to consider
 
 ## Convenient things: Custom editors, packaging methods and others
-When you install Renpy, there is a built-in editor that you can work with _(usually Editra)_. But, I find that using **Visual Studio Code** or **Notepad++** is more convenient than what Renpy offers. There is nothing wrong using Editra, as it is usable than a normal notepad. Use any code editor whatever it suits you. _I recommend Visual Studio Code_
+### Visual Studio Code/Notepad++ over Editra
+When you install Renpy, there is a built-in editor that you can work with _(usually Editra)_. But, I find that using **Visual Studio Code** or **Notepad++** is more convenient than what Renpy offers. Reasons:
+* Better autofill
+* Dark mode _VSC_
+* Able to see changes (when editing inside Github folder, if you have GitHub Desktop installed) _VSC_
+* Other great features that I don't know
 
-I use a "normal" way to pack this mod in zip form. _Note: I said "normal" because it was supposed to be, but people don't use it very often._ I find that people often use rpatool instead to repack their mods. It's nice way to do to train people to use CMD, but there is another way to pack them. Using `build`-in Renpy inside `option.rpy` makes your life easier. It would be hassle at first setting them up, but in the end, it will be worth it. More info on `build`: https://www.renpy.org/doc/html/build.html
+There is nothing wrong using Editra, as it is usable than a normal notepad. Use any code editor whatever it suits you. _I recommend Visual Studio Code_
 
-From [**line 221**](https://github.com/firelightning13/DDLC-MCRevengeMod/blob/master/options.rpy#L221) in `options.rpy`:
+### Renpy's build distribution over RPATool
+I use a _"normal"_ way to pack this mod in zip form. _Note: I said "normal" because it was supposed to be, but people don't use it very often._ I find that people often use _rpatool_ instead to repack their mods. It's a nice way to train yourself to use CMD, but there is another way to pack them. Using **"build distribution"** method already in Renpy makes your life easier. It would be a hassle at first setting them up, but in the end, it will be worth it. More info on build distribution: https://www.renpy.org/doc/html/build.html
+
+In `options.rpy`, from [**line 221**](https://github.com/firelightning13/DDLC-MCRevengeMod/blob/master/options.rpy#L221) in `options.rpy`:
 
 ```python
 build.package(build.directory_name + "source",'zip','source',description='Source Code Archive')
 build.package(build.directory_name + "Mod",'zip',build.name,description='DDLC Compatible Mod')
 ```
-This code sets up/declare package(s) that need to extract. _Source Code Archive is optional, you can remove it if you want_
+This code sets up/declare package(s) that need to be distributed in .zip form. _Source Code Archive is optional, you can remove it if you want_
 
 ```python
 ##Optionally include a zip file with all source code
@@ -145,7 +159,7 @@ build.classify("game/splash.rpyc",build.name) # the file that is not packed, but
 build.classify("game/**.rpyc","mod_assets") # packs every .rpyc file inside game folder in form of .rpa
 build.classify("README.html",build.name) # the file that is not packed, but will be included in zip file
 ```
-This sorts every files inside your working folder. You can pick which file you want to be packed or leave any file as-is
+This will packs every files necessary inside your working folder and distribute in .zip file automatically. You can pick which file you want to be packed or leave any file as-is. _Note: You might want to name/update your mod with proper version in the same file (`options.rpy`)_
 
 After setting up everything inside `options.rpy`, you can go ahead and pack everything up.
 
