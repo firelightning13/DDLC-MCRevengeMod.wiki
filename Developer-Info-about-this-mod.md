@@ -123,6 +123,11 @@ I'm using FL Studio 12 (now 20) as an audio tool (and I suck at composing musics
 * [**FL Studio 20**](https://www.image-line.com/flstudio/)
 * [**dBlue Glitch v1.3**](http://illformed.org/) _VST plugin, download the old version instead of new_
 
+Also, this game uses glitching images to make the atmosphere worse even further. Use any tool that can glitch out the images for you. I used a website called **Glitchy3bitDither** most of the time, and sometimes I used Adobe Photoshop to do some touch-ups effects, and a bit of vector shapes using Adobe Illustrator.
+* [**Glitchy3bitDither**](http://jkirchartz.com/Glitchy3bitdither/)
+
+There are other things that glitch stuff can be achieve using codes. You can use already used glitch effect in the original DDLC such as glitching sounds from the start of the Act II, easter egg menus, glitched dialogues, etc. Use random number generator to make things more interesting.
+
 ## Other things to consider
 
 ## Convenient things: Custom editors, packaging methods and others
@@ -136,6 +141,8 @@ When you install Renpy, there is a built-in editor that you can work with _(usua
 There is nothing wrong using Editra, as it is usable than a normal notepad. Use any code editor whatever it suits you. _I recommend Visual Studio Code_
 
 ### Renpy's build distribution over RPATool
+\* _This guide is entirely optional, you can proceed to pack your mods with whatever method you like. This method can be somehow confusing and can be lead to wrong things._
+
 I use a _"normal"_ way to pack this mod in zip form. _Note: I said "normal" because it was supposed to be, but people don't use it very often._ I find that people often use _rpatool_ instead to repack their mods. It's a nice way to train yourself to use CMD, but there is another way to pack them. Using **"build distribution"** method already in Renpy makes your life easier. It would be a hassle at first setting them up, but in the end, it will be worth it. More info on build distribution: https://www.renpy.org/doc/html/build.html
 
 In `options.rpy`, from [**line 221**](https://github.com/firelightning13/DDLC-MCRevengeMod/blob/master/options.rpy#L221) in `options.rpy`:
